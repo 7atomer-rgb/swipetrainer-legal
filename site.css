@@ -257,3 +257,7 @@ footer{border-top:1px solid var(--line);padding:46px 24px}
 
 .navlink{display:none}@media (min-width:560px){.navlink{display:inline}}
 .btn-play{white-space:nowrap}
+.cmp{width:100%;border-collapse:collapse;margin:14px 0 8px;font-size:.92rem}
+.cmp th,.cmp td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp th{color:var(--faint);font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em}
+.cmp td:first-child{font-weight:700;white-space:nowrap}
